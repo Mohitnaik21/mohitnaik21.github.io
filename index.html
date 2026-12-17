@@ -208,6 +208,42 @@
         <div class="section-content work-list">
           <article class="work-item">
             <div>
+              <p class="work-type">Machine learning research</p>
+              <h3>
+                Efficient Fine-Tuning of CodeBERT for Error Classification
+                <span class="inline-links">
+                  <a
+                    href="https://github.com/Mohitnaik21/codebert-pymeta-efficient-finetuning"
+                    target="_blank"
+                    rel="noreferrer"
+                    >GitHub</a
+                  >
+                </span>
+              </h3>
+            </div>
+            <p>
+              Ran 27 controlled GPU experiments comparing full and selective
+              layer fine-tuning of CodeBERT, classifying 48,639 student code
+              pairs into 14 error categories with problem-disjoint splits to
+              prevent data leakage.
+            </p>
+            <p>
+              Measured 62% lower peak GPU memory and 45% less compute per update
+              with selective fine-tuning, at a cost of held-out macro F1 falling
+              from 0.323 to 0.293. Faster updates did not consistently reach the
+              same validation score sooner.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>PyTorch</li>
+              <li>Hugging Face Transformers</li>
+              <li>CodeBERT</li>
+              <li>Python</li>
+              <li>CUDA</li>
+            </ul>
+          </article>
+
+          <article class="work-item">
+            <div>
               <p class="work-type">Learning platform</p>
               <h3>Adaptive Learning Platform</h3>
             </div>
